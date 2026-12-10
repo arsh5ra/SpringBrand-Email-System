@@ -154,6 +154,17 @@ Best,
 [Your name]
 SpringBrand
 
+## LinkedIn conversation openers (method for 1st-degree connections)
+
+Use this format for every LinkedIn prospect Arsham shares.
+
+1. Fit analysis. Read the whole profile and decide which side of the person is a real buyer (founder, owner, side business, budget holder) versus not a buyer (job seeking, junior role). Pick the SpringBrand product that fits best (SpringBrand agents for marketers, e-commerce and agencies, Super Link for developers and AI agent builders). List the 3 to 4 features that match their pain.
+2. Clever hook. Find something specific and playful in their public profile (a company name, a career win, an unusual combination) and open with it.
+3. Opening message. Short, humanized, casual. One easy question with 2 or 3 options, where each option maps to a SpringBrand feature. No pitch in the opener.
+4. Follow-up table. For each likely answer, a ready reply that brings in SpringBrand naturally and ends with a free sample run or a short demo (test on the demo account first).
+
+Connection request notes (for people not yet connected) follow the short style. Specific compliment, one line on SpringBrand, "Would love to connect!", under the LinkedIn character limit.
+
 ## Suggested 5-email sequence built from the templates
 
 | Day | Email | Template to adapt |
